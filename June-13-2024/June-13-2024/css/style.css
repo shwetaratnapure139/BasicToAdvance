@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.div1{
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    margin: 30px;
+}
+
+.div2{
+    width: 250px;
+    height: 250px;
+    /* border: 2px solid black; */
+    margin: 30px;
+    background-color: red;
+}

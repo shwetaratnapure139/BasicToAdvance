@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.list-parent{
+    display: none;
+}
+.head1{
+    background-color: black;
+    /* height: 80px; */
+}
+.nav-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media(min-width:768px){
+    .menu{
+        display: none;
+    }
+    .list-parent{
+        display: block;
+        display: flex;
+        /* border: 1px solid white; */
+        width: 70%;
+        justify-content: space-around;
+    }
+    .list-parent li{
+        list-style-type: none;
+    }
+    .list-parent a{
+        text-decoration: none;
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: white;
+    }
+}

@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.para1{
+    font-size: 30px;
+    /* font-style: italic; */
+    font-weight: 600;   /* Range: 100 to 900 */
+    line-height: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}

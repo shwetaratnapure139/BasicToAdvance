@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12+Charted&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: myfont;
+    src: url("../fonts/Willow.ttf");
+}
+
+@font-face {
+    font-family: myfont2;
+    src: url("../fonts/font2/BoogieBoys.ttf");
+}
+.para1{
+        font-family: myfont;
+}
+
+.head1{
+    font-family: myfont2;
+}
+
+.head2{
+    font-family: "Jacquard 12 Charted", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}

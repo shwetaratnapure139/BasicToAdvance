@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: black;
+    height: 80px;
+}
+
+.list-parent li{
+    list-style-type: none;
+}
+
+.list-parent a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.list-parent{
+    display: flex;
+    /* border: 1px solid white; */
+    width: 70%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.main-parent{
+    display: flex;
+    height: 80px;
+    justify-content: space-evenly;
+    align-items: center;
+}

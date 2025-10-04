@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.mydiv{
+    width: 250px;
+    height: 250px;
+}
+.one{
+    background-color: red;
+    float: left;
+}
+.two{
+    background-color: green;
+    float: right;
+}
+.three{
+    background-color: orange;
+    clear: both;
+    /* width: 300px;
+    height: 300px; */
+}

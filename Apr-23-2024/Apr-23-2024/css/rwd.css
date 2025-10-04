@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.child{
+    /* width: 250px; */
+    height: 250px;
+    /* border: 2px solid black; */
+}
+.one{
+    background-color: red;
+}
+.two{
+    background-color: green;
+}
+.three{
+    background-color: orange;
+}
+.four{
+    background-color: blue;
+}
+.five{
+    background-color: brown;
+}
+.six{
+    background-color: blueviolet;
+}
+
+
+@media(min-width:768px){
+
+    .parent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .child{
+        width: 50%;
+    }
+
+}
+
+@media(min-width:992px){
+    .child{
+        width: 25%;
+    }
+}

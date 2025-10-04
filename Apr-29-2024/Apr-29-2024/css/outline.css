@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.mydiv{
+    width: 300px;
+    height: 300px;
+    /* border: 2px solid black; */
+    margin: 40px;
+    /* background-color: red; */
+    /* background: linear-gradient(red,green,orange,blue); */
+    /* background: linear-gradient(to top,red,green,orange,blue); */
+    background: linear-gradient(-45deg,red,green,orange,blue);
+
+
+
+    /* outline: 2px solid blue; */
+    /* outline-offset: 20px; */
+    /* border-radius: 50%; */
+    /* clip-path: circle(50.2% at 50% 100%); */
+}

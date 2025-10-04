@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    border: 2px solid black;
+    width: 70%;
+    height: 500px;
+    margin: 0 auto;
+
+    display: flex;
+    /* justify-content: center; */
+    /* justify-content: left; */
+    /* justify-content: right; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+    /* justify-content: space-between; */
+
+    /* align-items: center; */
+    /* align-items: flex-start; */
+    /* align-items: flex-end; */
+
+    /* gap: 40px; */
+
+    /* flex-wrap: wrap; */
+}
+.child{
+    width: 250px;
+    height: 250px;
+}
+.one{
+    background-color: red;
+    order: 2;
+}
+.two{
+    background-color: green;
+    /* align-self: center; */
+    order: 1;
+}
+.three{
+    background-color: blueviolet;
+    /* align-self: flex-end; */
+    order: 3;
+}

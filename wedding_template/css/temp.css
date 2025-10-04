@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+  font-family:"Raleway,sans-serif"; 
+}
+.list-parent{
+    display:none;
+}
+
+.head{
+    background-color:black;
+    opacity: 0.5;
+    position: fixed ;
+    top:0;
+    height: 80px; 
+    width: 100%;
+
+}
+.nav-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+   
+}
+.background-img{
+    background-image: url("../Image/Background/wedding_couple.jpg");
+    background-size: cover;
+   height:300px;
+ 
+
+}
+.head-text{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+.para{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+.head-two{
+    text-align: center;
+    color:gray ;
+    /* margin: 40px 0; */
+}
+.img-two{
+    width: 210px;
+    margin:40px 0;
+    padding: 40px 0;
+    position: relative;
+    top: 40px;
+    left:60px;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.para-two{
+    /* padding: 20px; */
+    color: gray;
+    font-size: 20px;
+    box-sizing: content-box;
+}
+.btn{
+    width: 210px;
+    height: 50px;
+    text-align: center;
+    position: relative;
+    left:500px;
+    background-color: black;
+    font-weight: 200; 
+    font-size: 20px;
+    margin: 80px 0;
+    
+}
+.anchor{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+
+}
+.btn:hover{
+    background-color: gray;
+}
+.background-two{
+    background-image: url("../Image/Background/flowers.jpg");
+    background-size: cover;
+    height:250px;
+}
+.background-h2{
+    text-align: center;
+    color: white;
+    font-size: 80px;
+    font-weight: 200;
+    line-height:100px; 
+}
+.background-h4{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+.head-three{
+    text-align: center;
+    color:gray ;
+    /* margin: 40px 0; */
+}
+
+   
+    
+@media(min-width:768px){
+    .background-img{
+        background-image: url("../Image/Background/wedding_couple.jpg");
+        background-size: cover;
+        height:800px;
+        background-position: center;
+      
+     }
+    .head-text{
+        font-size: 100px;
+        font-weight: 500;
+        /* padding: 80px 0; */
+        display: flex;
+        justify-content:center;
+        align-items: center;
+    }  
+    .para{
+        text-align: center;
+        color:white;
+        font-size: 20px;
+        line-height:200px;
+       
+    }
+
+    .btn{
+       display: flex;
+       justify-content: space-evenly;
+       align-items: center;
+       position: relative;
+       left:250px;
+       /* margin: 20px; */
+       margin-bottom: 20px;
+       box-sizing: border-box;
+        
+    }
+    .background-two{
+        background-position: center;
+        width: 100%;
+        height: 550px;
+        margin: 40px 0;
+        padding: 80px 0;
+    }
+    .head-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    position: relative;
+    top: 80px;
+  }
+}
+@media(min-width:992px){
+    .nav-parent{
+        height: 50px;
+    }
+    .menu{
+        display: none;
+    }
+    .list-parent{
+        display: block;
+        display: flex;
+        /* border: 1px solid white; */
+        width: 70%;
+        justify-content: space-around;
+    }
+    .list-parent li{
+        list-style-type: none;
+    }
+    .list-parent a{
+        text-decoration: none;
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: white;
+    }
+    .img-two{
+        width: 50%;
+        margin: 0 auto;
+        text-align: center;
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        box-sizing: border-box;
+        background-position: center;
+    }
+    .btn{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    }
+}

@@ -1,0 +1,30 @@
+:root{
+    --color1: #C40C0C;
+    --color2: #B51B75;
+    --color3: #E65C19;
+    --color4: #F8D082;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.mydiv{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.one{
+    background: var(--color3);
+}
+
+.two{
+    background:var(--color1);
+}
+.three{
+    background: var(--color4);
+}
+.four{
+    background: var(--color2);
+}

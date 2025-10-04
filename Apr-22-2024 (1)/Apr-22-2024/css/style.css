@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.div1{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blueviolet;
+
+    /* border-radius: 30px; */
+    /* border-radius: 50%; */
+    /* border-radius: 40px 10px 40px 10px; */
+
+    box-shadow: 10px 10px 15px 5px #000;
+}

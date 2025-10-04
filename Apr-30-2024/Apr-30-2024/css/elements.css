@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.head1::after{
+    content: "World";
+}
+
+.head1::before{
+    content: "Welcome!! ";
+}
+
+.para1::selection{
+    background-color: black;
+    color: chocolate;
+}

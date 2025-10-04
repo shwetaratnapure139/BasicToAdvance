@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.div1{
+    width: 500px;
+    height: 400px;
+    border: 2px solid black;
+    margin: 20px;
+
+    background-image: url("../images/background/image1.jpg");
+    background-size: cover;
+    /* background-size: 40% 40%; */
+    /* background-repeat: no-repeat; */
+    /* background-attachment: scroll; */
+    /* background-attachment: fixed; */
+    /* background-position: bottom right; */
+    /* background-position: center center; */
+
+}
+
+.head2{
+    color: white;
+    text-align: center;
+}

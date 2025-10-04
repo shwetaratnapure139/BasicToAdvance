@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.parent{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+}
+
+    /* Descendent Selector: When you select the child through the parent */
+.parent h1{
+    color: red;
+}
+
+
+/* Child Combinator: When you want to apply similar properties to similar combinations on the webpage */
+div>p{
+    color: darkblue;
+
+}
+
+/* Selector list: To select multiple HTML elements */
+
+.para1,.para2,.para3{
+    background-color: blueviolet;
+}

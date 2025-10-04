@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+    margin: 40px;
+}
+.child{
+    width: 250px;
+    height: 250px;
+    background-color: green;
+
+    /* position: absolute; */
+    position: relative;
+    top: 10px;
+    left: 10px;
+    /* z-index: -1; */
+}

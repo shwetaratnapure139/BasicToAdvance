@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.div1{
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    background-color: blueviolet;
+    margin: 20px;
+
+    transition-duration: 3s;
+    /* transition-delay: 2s; */
+
+    /* transition-timing-function: ease; */
+    /* slow start, slow mid, slow end */
+
+    /* transition-timing-function: ease-in; */
+    /* Slow Start, Fast End */
+
+    /* transition-timing-function: ease-out; */
+    /* Fast Start, Slow end */
+
+    /* transition-timing-function: ease-in-out; */
+    /* Slow Start, Fast mid, Slow End */
+
+    /* transition-timing-function: linear; */
+    /* Same speed everytime */
+
+    transition-timing-function: cubic-bezier(.35,.8,.58,.24);
+
+}
+
+.div1:hover{
+    margin: 130px;
+}

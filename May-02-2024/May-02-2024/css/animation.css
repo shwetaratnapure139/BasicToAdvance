@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.one{
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    background-color: pink;
+    margin: 20px;
+
+    animation-name: first;
+    animation-duration: 2s;
+    /* animation-delay: 2s; */
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+    /* animation-iteration-count: infinite; */
+    /* animation-direction: reverse; */
+    animation-fill-mode: forwards;
+
+}
+
+@keyframes first {
+    0%{
+        
+    }
+    25%{
+        margin: 40px ;
+        border-radius: 10%;
+        background-color: palevioletred;
+    }
+    50%{
+        margin: 60px;
+        border-radius: 20%;
+        background-color: deeppink;
+
+
+    }
+    75%{
+        margin: 80px;
+        border-radius: 35%;
+        background-color: darkmagenta;
+
+
+    }
+    100%{
+        margin: 100px;
+        border-radius: 50%;
+        background-color: red;
+
+
+    }
+}

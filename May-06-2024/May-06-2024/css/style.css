@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.child{
+    height: 250px;
+}
+.one{
+    background-color: red;
+}
+.two{
+    background-color: green;
+}
+.three{
+    background-color: chocolate;
+}
+.four{
+    background-color: blueviolet;
+}
+.five{
+    background-color: cornflowerblue;
+}
+.six{
+    background-color: crimson;
+}
+.parent{
+    border: 2px solid black;
+}

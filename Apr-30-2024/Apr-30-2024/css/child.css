@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.child{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+/* .child:first-child{
+    background-color: red;
+} */
+
+/* .child:last-child{
+    background-color: blue;
+} */
+
+/* .child:nth-child(2){
+    background-color: green;
+} */
+
+.child:nth-child(even){
+    background-color: brown;
+}
+
+.child:nth-child(odd){
+    background-color:chartreuse;
+}

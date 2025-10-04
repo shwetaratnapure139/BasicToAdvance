@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.one{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+}
+.parent{
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+}
+.child{
+    background-color: red;
+}
+p{
+    font-size: 25px;
+}
+.para2{
+    background-color: chartreuse;
+}
